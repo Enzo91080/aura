@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Resto Client",
+    "slug": "resto-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android", "web"],
+    "extra": {
+      "note": "Définissez EXPO_PUBLIC_API_URL au lancement si besoin."
+    }
+  }
+}
